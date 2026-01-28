@@ -1,0 +1,53 @@
+# Build artifacts
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / IntelliJ
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Environment files
+.env
+.env.*
+
+# Tooling caches
+**/.cache/
+
+# Docker
+**/docker-compose.override.yml
+
+# Local planning/docs
+progresstracker.md
+spec.txt
+prompt.txt
+plan.md
+
+# Local package feed
+local-packages/
